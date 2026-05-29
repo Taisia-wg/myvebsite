@@ -1,0 +1,33 @@
+.mydiv{
+    height: 200px;
+    width: 250px;
+    border: 2px solid black ;
+    margin: 10px;
+}
+
+#r1{
+    background-color: brown;
+}
+
+#r2{
+    background-color: chartreuse;
+    position: relative;
+    /*left: 500px; */
+    /*top: 50px; */
+   /*left: 30px; */
+    bottom: 30px;
+    right: 50px;
+    
+}
+
+#r3{
+    background-color: crimson;
+    position: absolute;
+    left: 50px;
+}
+
+#r4{
+    background-color: darkmagenta;
+    position: absolute;
+    left: 600px;
+}
